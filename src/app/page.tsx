@@ -74,12 +74,12 @@ export default function Home() {
             <span>📚 <strong className="text-gray-900">{stats.subjects ?? 0}</strong>과목</span>
           </div>
         )}
-        {process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID ? (
+        {process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID && process.env.NEXT_PUBLIC_ADSENSE_SLOT_ID ? (
           <ins
             className="adsbygoogle ad-slot"
             style={{ display: 'block' }}
             data-ad-client={process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID}
-            data-ad-slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ID || '1234567890'}
+            data-ad-slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ID}
             data-ad-format="auto"
             data-full-width-responsive="true"
           />

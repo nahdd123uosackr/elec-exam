@@ -346,12 +346,12 @@ export default function QuizPage({ config }: { config: FilterConfig }) {
       <div className="flex-1 flex min-h-0">
         {/* 문제 영역 (스크롤) */}
         <div className="flex-1 overflow-y-auto p-4 space-y-4">
-          {process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID ? (
+          {process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID && process.env.NEXT_PUBLIC_ADSENSE_SLOT_ID ? (
             <ins
               className="adsbygoogle ad-slot"
               style={{ display: 'block' }}
               data-ad-client={process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID}
-              data-ad-slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ID || '1234567890'}
+              data-ad-slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ID}
               data-ad-format="auto"
               data-full-width-responsive="true"
             />
