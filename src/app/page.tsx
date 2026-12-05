@@ -44,6 +44,29 @@ export default function Home() {
         <p className="text-lg text-gray-600 max-w-xl mx-auto">
           20년 기출문제를 AI와 함께 학습하세요
         </p>
+        <section className="mt-8 bg-white/80 border border-gray-200 rounded-2xl p-6 text-left max-w-2xl mx-auto shadow-sm">
+          <h2 className="text-xl font-bold text-gray-900 mb-3">시험 전날딱 30분, 이렇게 써먹기</h2>
+          <p className="text-sm text-gray-600 leading-relaxed mb-3">
+            전기기사 필기 준비는 막막한데 시간은 없을 때가 많습니다. 이 사이트는 20년치 기출을 과목별·회차별로 정리해 두고, 틀린 문제만 다시 모아서 보여 줍니다. AI 튜터에게 “왜 ②번인지” 물어보면 공식과 숫자까지 짚어서 설명해 줍니다.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm">
+            <div className="rounded-xl bg-blue-50 border border-blue-100 p-4">
+              <div className="text-2xl mb-1">📝</div>
+              <strong className="text-gray-900">오답만 모으기</strong>
+              <p className="text-xs text-gray-600 mt-1">틀린 문제는 자동 저장되어 취약 파트만 반복할 수 있습니다.</p>
+            </div>
+            <div className="rounded-xl bg-emerald-50 border border-emerald-100 p-4">
+              <div className="text-2xl mb-1">🤖</div>
+              <strong className="text-gray-900">AI 해설 질문</strong>
+              <p className="text-xs text-gray-600 mt-1">막히는 문제는 바로 질문하고 계산 근거를 확인하세요.</p>
+            </div>
+            <div className="rounded-xl bg-amber-50 border border-amber-100 p-4">
+              <div className="text-2xl mb-1">🔁</div>
+              <strong className="text-gray-900">반복 출제 표시</strong>
+              <p className="text-xs text-gray-600 mt-1">자주 나온 문제와 한 번 더 나온 문제를 따로 모아 봅니다.</p>
+            </div>
+          </div>
+        </section>
         {stats && (
           <div className="flex justify-center gap-6 mt-6 text-sm text-gray-500">
             <span>📝 <strong className="text-gray-900">{(stats.total ?? 0).toLocaleString()}</strong>문제</span>
@@ -51,6 +74,16 @@ export default function Home() {
             <span>📚 <strong className="text-gray-900">{stats.subjects ?? 0}</strong>과목</span>
           </div>
         )}
+        {process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID ? (
+          <ins
+            className="adsbygoogle ad-slot"
+            style={{ display: 'block' }}
+            data-ad-client={process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID}
+            data-ad-slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_ID || '1234567890'}
+            data-ad-format="auto"
+            data-full-width-responsive="true"
+          />
+        ) : null}
         {storageStats.totalSolved > 0 && (
           <div className="flex justify-center items-center gap-4 mt-3 text-xs text-gray-600">
             <span className="bg-white/80 border border-gray-200 px-3.5 py-1.5 rounded-full shadow-xs">
