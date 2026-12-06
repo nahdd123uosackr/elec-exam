@@ -45,7 +45,7 @@ export default function Home() {
           20년 기출문제를 AI와 함께 학습하세요
         </p>
         <section className="mt-8 bg-white/80 border border-gray-200 rounded-2xl p-6 text-left max-w-2xl mx-auto shadow-sm">
-          <h2 className="text-xl font-bold text-gray-900 mb-3">시험 전날딱 30분, 이렇게 써먹기</h2>
+          <h2 className="text-xl font-bold text-gray-900 mb-3">시험 전날 딱 30분, 이렇게 써먹기</h2>
           <p className="text-sm text-gray-600 leading-relaxed mb-3">
             전기기사 필기 준비는 막막한데 시간은 없을 때가 많습니다. 이 사이트는 20년치 기출을 과목별·회차별로 정리해 두고, 틀린 문제만 다시 모아서 보여 줍니다. AI 튜터에게 “왜 ②번인지” 물어보면 공식과 숫자까지 짚어서 설명해 줍니다.
           </p>
